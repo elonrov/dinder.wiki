@@ -1,1 +1,1 @@
-Welcome to the dinder wiki!
+Welcome to the Dinder wiki!
