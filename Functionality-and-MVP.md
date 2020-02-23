@@ -5,7 +5,12 @@
 * SessionId expires after 1 hour and cannot be reaccessed 
 
 ### Options Generation
-* Using the Yelp API, Dinder will generate a list of 15 options matching host-provided geo and price preferences. 
+* Using the Yelp API, Dinder will generate a list of 15 options matching host-provided geo and price preferences.
+ 
+### Option Profiles
+* Restaurant profile details including photos, menu, reviews, description, location
+* * details from Yelp API
+* * On matching page, user can click into the option to review details before deciding whether to approve or reject.
 
 ### Matching & Winner Picking
 * Upon login to session, each user will be provided each option to either approve or reject. 
