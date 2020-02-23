@@ -1,1 +1,5 @@
-Background and Overview
+## Background
+Dinder is the solution to one of the 21st century's most pressing problems. Choosing where to go to dinner with a group of friends has become nearly impossible. Instead of wallowing in indecision, fearful of seeming either too bossy or too flakey, use Dinder to quickly pick a spot to eat that you and your friends can all agree on. 
+
+## Overview 
+Using neighborhood and price range preferences, Dinder will generate a list of potential dinner options that you and your friends might like. The host provides Dinder with these preferences, as well as with each member's email. We'll send each member a unique link to participate. Each friend will get a chance to either approve or reject each generated option. When Dinder finds a spot that every member of your group has approved, that matching session will end and your group decision nightmare will have been averted. If no option receives 100% approval, a new round will begin with all new preferences until Dinder finds you a spot your friends can all agree on. 
