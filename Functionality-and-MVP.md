@@ -21,4 +21,4 @@
 ## Bonus Features:
 * Two rounds of the game: Round 1 to narrow down cuisine or neighborhood; Round 2 to pick a restaurant
 * A 'superlike' and a 'veto'; 1 superlike can make up for 1 'no' vote, but not for a 'veto'. 
-
+* Backend user auth for returning users
