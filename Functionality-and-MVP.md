@@ -5,7 +5,8 @@
 * SessionId expires after 1 hour and cannot be reaccessed 
 
 ### Options Generation
-* Using the Yelp API, Dinder will generate a list of 15 options matching host-provided geo and price preferences.
+* Alpha version uses hardcoded array of 15 dinner option categories. 
+* Once we can get the session functionality, we will use the Yelp API to generate a list of 15 options matching host-provided geo and price preferences.
  
 ### Option Profiles
 * Restaurant profile details including photos, menu, reviews, description, location
