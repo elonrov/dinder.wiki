@@ -1,4 +1,4 @@
-* Akeem Nicholas 
-* Calvin Curnuck
-* Elon Rov
-* Harry Zec
+* Akeem Nicholas - Flex Dev
+* Calvin Curnuck - Lead Frontend
+* Elon Rov - Team Lead
+* Harry Zec - Lead Backend
